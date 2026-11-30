@@ -1,18 +1,4 @@
 {
- "1d4e15d4da42": {
-  "platform": "youdo",
-  "title": "Создание reels",
-  "price": 30000,
-  "url": "https://youdo.com/t15426265",
-  "ts": 1794835642.5866435
- },
- "f1282d402c7e": {
-  "platform": "youdo",
-  "title": "UGC креатор / фотограф/видеограф",
-  "price": 30000,
-  "url": "https://youdo.com/t15426344",
-  "ts": 1794835643.2660503
- },
  "31cefe2346ea": {
   "platform": "youdo",
   "title": "Менеджер роликов",
@@ -250,5 +236,19 @@
   "price": 30000,
   "url": "https://youdo.com/t15465825",
   "ts": 1795874380.341878
+ },
+ "36275f57ab64": {
+  "platform": "youdo",
+  "title": "Создание видео ИИ",
+  "price": 20000,
+  "url": "https://youdo.com/t15475292",
+  "ts": 1796056974.3852973
+ },
+ "d3a3d76881c2": {
+  "platform": "youdo",
+  "title": "Снять постановочное видеоинтервью о живописи под ключ...",
+  "price": null,
+  "url": "https://youdo.com/t15472838",
+  "ts": 1796056975.5080335
  }
 }
