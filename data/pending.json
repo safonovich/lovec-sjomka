@@ -1,81 +1,4 @@
 {
- "31cefe2346ea": {
-  "platform": "youdo",
-  "title": "Менеджер роликов",
-  "price": 30000,
-  "url": "https://youdo.com/t15429610",
-  "ts": 1794924762.2316642
- },
- "c1076f32eac9": {
-  "platform": "youdo",
-  "title": "AI-сериал из 100 серий",
-  "price": 800000,
-  "url": "https://youdo.com/t15429219",
-  "ts": 1794924767.4402344
- },
- "12cee0fa0895": {
-  "platform": "youdo",
-  "title": "Съемка 10 роликов на складе",
-  "price": 50000,
-  "url": "https://youdo.com/t15429185",
-  "ts": 1794924771.632185
- },
- "6ad4af89b268": {
-  "platform": "youdo",
-  "title": "Нужны короткие видео для карточек товара на Wildberries...",
-  "price": 30000,
-  "url": "https://youdo.com/t15427499",
-  "ts": 1794924772.4149282
- },
- "1f5b0ae59194": {
-  "platform": "youdo",
-  "title": "Монтаж видео помощью ИИ",
-  "price": 30000,
-  "url": "https://youdo.com/t15433882",
-  "ts": 1795009451.8171592
- },
- "764c17d30213": {
-  "platform": "youdo",
-  "title": "Семейный фотограф",
-  "price": 22000,
-  "url": "https://youdo.com/t15433361",
-  "ts": 1795009453.1283894
- },
- "0abfb9fb06d3": {
-  "platform": "youdo",
-  "title": "Монтаж видео",
-  "price": 35000,
-  "url": "https://youdo.com/t15432794",
-  "ts": 1795009454.4297895
- },
- "160bf96ac7d8": {
-  "platform": "youdo",
-  "title": "Нужен фотограф на производство",
-  "price": 15000,
-  "url": "https://youdo.com/t15431135",
-  "ts": 1795009455.60855
- },
- "0aff17e5a02a": {
-  "platform": "youdo",
-  "title": "Монтаж видео",
-  "price": 15000,
-  "url": "https://youdo.com/t15435800",
-  "ts": 1795097575.4808123
- },
- "491d83c3a44e": {
-  "platform": "youdo",
-  "title": "Нужен фотограф",
-  "price": 100000,
-  "url": "https://youdo.com/t15435796",
-  "ts": 1795097576.5900848
- },
- "4030ab0135cb": {
-  "platform": "youdo",
-  "title": "Девушка модельной внешности",
-  "price": 100000,
-  "url": "https://youdo.com/t15435001",
-  "ts": 1795097577.9346058
- },
  "cb550c9c318b": {
   "platform": "youdo",
   "title": "Нужен видеограф",
@@ -250,5 +173,40 @@
   "price": null,
   "url": "https://youdo.com/t15472838",
   "ts": 1796056975.5080335
+ },
+ "75c08125d7d6": {
+  "platform": "youdo",
+  "title": "Репортажная фото- и видеосъёмка на телефон",
+  "price": null,
+  "url": "https://youdo.com/t15488241",
+  "ts": 1796363310.5609012
+ },
+ "895e981f3ad7": {
+  "platform": "youdo",
+  "title": "Фотограф на бракосочетание",
+  "price": null,
+  "url": "https://youdo.com/t15487402",
+  "ts": 1796363311.5844033
+ },
+ "aef8be830b0a": {
+  "platform": "youdo",
+  "title": "Нужно создать видеоролик под ключ",
+  "price": 30000,
+  "url": "https://youdo.com/t15482761",
+  "ts": 1796363312.547366
+ },
+ "ad39e9b74c45": {
+  "platform": "youdo",
+  "title": "Монтаж и цветокорр видео: 3 ролика по 7-10 мин и 1...",
+  "price": 35000,
+  "url": "https://youdo.com/t15481582",
+  "ts": 1796363313.634667
+ },
+ "ca34a7321a8d": {
+  "platform": "youdo",
+  "title": "Снять и смонтировать видеоролик",
+  "price": 100000,
+  "url": "https://youdo.com/t15480402",
+  "ts": 1796363314.709292
  }
 }
