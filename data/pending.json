@@ -1,32 +1,4 @@
 {
- "a72c6fb54773": {
-  "platform": "youdo",
-  "title": "Нарезка рилсов удалённо",
-  "price": 50000,
-  "url": "https://youdo.com/t15444505",
-  "ts": 1795267087.3677216
- },
- "d4e9d4fae2ee": {
-  "platform": "youdo",
-  "title": "Фотограф",
-  "price": 22000,
-  "url": "https://youdo.com/t15442222",
-  "ts": 1795267088.1455226
- },
- "986467d14cb2": {
-  "platform": "youdo",
-  "title": "Ищу рилсмейкера",
-  "price": 25000,
-  "url": "https://youdo.com/t15442206",
-  "ts": 1795267089.3171906
- },
- "62ab5705a277": {
-  "platform": "youdo",
-  "title": "Необходим художник/аниматор Doodles на штатную позицию...",
-  "price": 20000,
-  "url": "https://youdo.com/t15441565",
-  "ts": 1795267090.0988247
- },
  "4381371af23f": {
   "platform": "youdo",
   "title": "Съемка и монтаж рилс",
@@ -180,5 +152,12 @@
   "price": 15000,
   "url": "https://youdo.com/t15489946",
   "ts": 1796393169.4394443
+ },
+ "6fa3df985943": {
+  "platform": "youdo",
+  "title": "Снять 14 Reels для бренда корпоративных подарков",
+  "price": null,
+  "url": "https://youdo.com/t15492403",
+  "ts": 1796479588.1996284
  }
 }
