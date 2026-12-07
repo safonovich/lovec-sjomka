@@ -1,11 +1,4 @@
 {
- "4381371af23f": {
-  "platform": "youdo",
-  "title": "Съемка и монтаж рилс",
-  "price": 30000,
-  "url": "https://youdo.com/t15449161",
-  "ts": 1795448907.5522144
- },
  "3478654a79b7": {
   "platform": "youdo",
   "title": "Монтаж видео",
@@ -173,5 +166,26 @@
   "price": 20000,
   "url": "https://youdo.com/t15495013",
   "ts": 1796566563.3886049
+ },
+ "5aa4ac9014d5": {
+  "platform": "youdo",
+  "title": "Видео съемка на телефон",
+  "price": 25000,
+  "url": "https://youdo.com/t15498092",
+  "ts": 1796662004.5951095
+ },
+ "197ee67ad3e7": {
+  "platform": "youdo",
+  "title": "Необычная фотосессия с крыльями под ключ",
+  "price": null,
+  "url": "https://youdo.com/t15497463",
+  "ts": 1796662005.2833264
+ },
+ "e3f91a605832": {
+  "platform": "youdo",
+  "title": "Фотосъемка на корпоратив",
+  "price": 22000,
+  "url": "https://youdo.com/t15496876",
+  "ts": 1796662005.943374
  }
 }
