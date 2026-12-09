@@ -1,32 +1,4 @@
 {
- "a4e48c22d9e8": {
-  "platform": "youdo",
-  "title": "Фигуры медведей как на фото",
-  "price": 50000,
-  "url": "https://youdo.com/t15455497",
-  "ts": 1795620190.589635
- },
- "46fdbfc79057": {
-  "platform": "youdo",
-  "title": "Фотограф-видеограф на инвестиционное мероприятие |...",
-  "price": 15000,
-  "url": "https://youdo.com/t15454939",
-  "ts": 1795620192.1462622
- },
- "fb81b256dedc": {
-  "platform": "youdo",
-  "title": "Услуги фотографа",
-  "price": 15000,
-  "url": "https://youdo.com/t15454814",
-  "ts": 1795620193.5591545
- },
- "68c598f0e7ee": {
-  "platform": "youdo",
-  "title": "Фотосъемка дома",
-  "price": 15000,
-  "url": "https://youdo.com/t15453777",
-  "ts": 1795620195.0496504
- },
  "08c59150084e": {
   "platform": "youdo",
   "title": "Фотосъёмка для актёрского портфолио",
@@ -173,5 +145,33 @@
   "price": 25000,
   "url": "https://youdo.com/t15498875",
   "ts": 1796749552.3541586
+ },
+ "c33da3e2ee8d": {
+  "platform": "youdo",
+  "title": "Снять и смонтировать рилс по медицинской тематике",
+  "price": 30000,
+  "url": "https://youdo.com/t15503690",
+  "ts": 1796841927.014696
+ },
+ "892dbc71642d": {
+  "platform": "youdo",
+  "title": "Видеосъёмка вокального концерта",
+  "price": 15000,
+  "url": "https://youdo.com/t15503205",
+  "ts": 1796841928.650454
+ },
+ "e321da1cdd33": {
+  "platform": "youdo",
+  "title": "Фотосессия в ванне",
+  "price": null,
+  "url": "https://youdo.com/t15502131",
+  "ts": 1796841930.291125
+ },
+ "cbcc5f2956a8": {
+  "platform": "youdo",
+  "title": "Фотограф на мероприятие",
+  "price": 15000,
+  "url": "https://youdo.com/t15502014",
+  "ts": 1796841931.4039476
  }
 }
