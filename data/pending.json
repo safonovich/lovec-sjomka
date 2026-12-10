@@ -173,5 +173,12 @@
   "price": 15000,
   "url": "https://youdo.com/t15502014",
   "ts": 1796841931.4039476
+ },
+ "ea2d871ad99c": {
+  "platform": "youdo",
+  "title": "Приготовить блюдо по ТЗ и снять видео для YouTube",
+  "price": null,
+  "url": "https://youdo.com/t15505771",
+  "ts": 1796889424.293915
  }
 }
