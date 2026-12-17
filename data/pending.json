@@ -215,5 +215,19 @@
   "price": 22000,
   "url": "https://youdo.com/t15525232",
   "ts": 1797507062.0456061
+ },
+ "2751adb890e6": {
+  "platform": "youdo",
+  "title": "Создать видео с помощью ии",
+  "price": 15000,
+  "url": "https://youdo.com/t15528639",
+  "ts": 1797528008.1240134
+ },
+ "4f7c1acec994": {
+  "platform": "youdo",
+  "title": "Нужен рилсмейкер",
+  "price": 20000,
+  "url": "https://youdo.com/t15528357",
+  "ts": 1797528009.7991004
  }
 }
