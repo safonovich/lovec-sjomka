@@ -1,25 +1,4 @@
 {
- "4d65d6916428": {
-  "platform": "youdo",
-  "title": "AI съемка ювелирных изделий",
-  "price": 20000,
-  "url": "https://youdo.com/t15526863",
-  "ts": 1797507059.0053768
- },
- "3ff156370a1f": {
-  "platform": "youdo",
-  "title": "Монтаж reels",
-  "price": 30000,
-  "url": "https://youdo.com/t15525841",
-  "ts": 1797507060.638529
- },
- "53dfc5758ffa": {
-  "platform": "youdo",
-  "title": "Фотограф/видеограф интерьерная съемка",
-  "price": 22000,
-  "url": "https://youdo.com/t15525232",
-  "ts": 1797507062.0456061
- },
  "2751adb890e6": {
   "platform": "youdo",
   "title": "Создать видео с помощью ии",
@@ -152,5 +131,12 @@
   "price": 15000,
   "url": "https://youdo.com/t15558737",
   "ts": 1798466386.5428665
+ },
+ "66fb09fb115a": {
+  "platform": "youdo",
+  "title": "Создание видеороликов под ключ",
+  "price": 90000,
+  "url": "https://youdo.com/t15570089",
+  "ts": 1798721747.2755013
  }
 }
