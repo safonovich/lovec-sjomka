@@ -1,18 +1,4 @@
 {
- "2751adb890e6": {
-  "platform": "youdo",
-  "title": "Создать видео с помощью ии",
-  "price": 15000,
-  "url": "https://youdo.com/t15528639",
-  "ts": 1797528008.1240134
- },
- "4f7c1acec994": {
-  "platform": "youdo",
-  "title": "Нужен рилсмейкер",
-  "price": 20000,
-  "url": "https://youdo.com/t15528357",
-  "ts": 1797528009.7991004
- },
  "b0e687bb2a5a": {
   "platform": "youdo",
   "title": "Кастинг директор",
@@ -138,5 +124,19 @@
   "price": 90000,
   "url": "https://youdo.com/t15570089",
   "ts": 1798721747.2755013
+ },
+ "80e7c3aeaf3a": {
+  "platform": "youdo",
+  "title": "Видео оператор",
+  "price": 30000,
+  "url": "https://youdo.com/t15573204",
+  "ts": 1798748878.9183834
+ },
+ "6d7b27ae67b9": {
+  "platform": "youdo",
+  "title": "СММ / Рилсмейкер",
+  "price": 50000,
+  "url": "https://youdo.com/t15573147",
+  "ts": 1798748880.0129464
  }
 }
